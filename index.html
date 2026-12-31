@@ -32,6 +32,20 @@ body.en{direction:ltr;font-family:"Playfair Display",Arial,sans-serif}body.en .h
 .rule-scales svg{width:26px;height:26px;flex:none;opacity:.85}
 .foot-scales{width:16px;height:16px;vertical-align:-3px;margin-inline-end:8px;color:var(--gold);opacity:.9}
 @media(max-width:560px){.seal{width:262px}.seal-h{font-size:80px}.seal-scales{width:32px;height:32px;margin-bottom:3px}.seal-inner small{margin-top:7px}.seal-inner span{margin-top:8px;font-size:10px}.rule-scales{padding:26px 0 0}.foot-scales{width:14px;height:14px}}
+/* ---- hero scales photograph, composed into the charcoal ---- */
+.hero-visual{position:relative;justify-self:center;width:min(100%,560px);margin:auto}
+.hero-photo{display:block;width:100%;height:auto;border-radius:2px;
+ -webkit-mask-image:radial-gradient(125% 112% at 50% 44%,#000 58%,rgba(0,0,0,.6) 80%,transparent 100%);
+ mask-image:radial-gradient(125% 112% at 50% 44%,#000 58%,rgba(0,0,0,.6) 80%,transparent 100%);
+ filter:saturate(1.04) contrast(1.03)}
+.hero-visual:after{content:"";position:absolute;inset:0;pointer-events:none;
+ background:radial-gradient(72% 58% at 50% 40%,transparent 42%,rgba(11,12,14,.5) 100%)}
+.hero-badge{position:absolute;left:0;bottom:14px;width:92px;height:92px;border:1px solid #a8894d66;border-radius:50%;
+ display:grid;place-items:center;background:rgba(11,12,14,.78);backdrop-filter:blur(6px);color:var(--gold2);
+ font:500 42px "Playfair Display",serif;z-index:2}
+.hero-badge:before{content:"";position:absolute;inset:8px;border:1px dashed #a8894d55;border-radius:50%}
+@media(max-width:850px){.hero-visual{width:min(100%,430px)}.hero-badge{width:78px;height:78px;font-size:35px;bottom:10px}}
+@media(max-width:560px){.hero-visual{width:100%}.hero-badge{width:66px;height:66px;font-size:30px;bottom:6px}.hero-photo{border-radius:0}}
 </style>
 </head>
 <body>
@@ -47,7 +61,7 @@ body.en{direction:ltr;font-family:"Playfair Display",Arial,sans-serif}body.en .h
 <h1 data-ar="رؤيتك القانونية،<br><em>مسؤوليتنا.</em>" data-en="Your legal vision,<br><em>our commitment.</em>">رؤيتك القانونية،<br><em>مسؤوليتنا.</em></h1>
 <p data-ar="يضم فريقنا محامين متخصصين في مختلف فروع القانون والقضايا، ونقدم خدمات المحاماة والاستشارات القانونية للأفراد والشركات، برؤية عملية واهتمام بالتفاصيل." data-en="Our team includes lawyers with expertise across a wide range of legal fields and cases. We provide legal representation and consultancy for individuals and businesses with practical insight and care.">يضم فريقنا محامين متخصصين في مختلف فروع القانون والقضايا، ونقدم خدمات المحاماة والاستشارات القانونية للأفراد والشركات، برؤية عملية واهتمام بالتفاصيل.</p>
 <div class="hero-buttons"><a class="btn" href="#booking" data-ar="احجز استشارة قانونية" data-en="Book a legal consultation">احجز استشارة قانونية</a><a class="btn outline" href="#services" data-ar="اكتشف خدماتنا" data-en="Explore services">اكتشف خدماتنا</a></div></div>
-<div class="seal"><div class="seal-inner"><svg class="seal-scales" aria-hidden="true"><use href="#ic-scales"/></svg><div class="seal-h">H</div><small>SHAWKY LEGAL</small><span data-ar="للمحاماة والاستشارات القانونية" data-en="LAW & LEGAL CONSULTANCY">للمحاماة والاستشارات القانونية</span></div></div>
+<div class="hero-visual"><img class="hero-photo" src="scales-hero.jpg" alt="" width="1698" height="1130" decoding="async" fetchpriority="high"><div class="hero-badge" aria-hidden="true"><span>H</span></div></div>
 </div></section>
 <div class="stats"><div class="wrap stats-grid"><div class="stat"><b data-ar="اهتمام بالتفاصيل" data-en="Attention to detail">اهتمام بالتفاصيل</b><span data-ar="دراسة كل مسألة بعناية" data-en="Every matter considered carefully">دراسة كل مسألة بعناية</span></div><div class="stat"><b data-ar="حلول عملية" data-en="Practical solutions">حلول عملية</b><span data-ar="توضيح الخيارات والخطوات" data-en="Clear options and next steps">توضيح الخيارات والخطوات</span></div><div class="stat"><b data-ar="تواصل واضح" data-en="Clear communication">تواصل واضح</b><span data-ar="متابعة وشرح مستمر" data-en="Consistent updates and guidance">متابعة وشرح مستمر</span></div></div></div>
 <div class="wrap rule-scales" aria-hidden="true"><svg><use href="#ic-scales"/></svg></div>
